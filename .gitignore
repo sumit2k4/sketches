@@ -1,0 +1,16 @@
+data/
+results/
+__pycache__/
+*.pyc
+zk/node_modules/
+zk/tmp/
+zk/*.ptau
+zk/*.zkey
+zk/*.wtns
+zk/*.r1cs
+zk/*.circom
+zk/*_js/
+zk/zk_results.jsonl
+zk/verifier_harp.sol
+zk/calldata_harp.txt
+zk/gas_result.json
